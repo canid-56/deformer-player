@@ -90,20 +90,25 @@ def has_access() -> bool:
 
 
 def request_access():
-    step(3, "モデルの利用申請")
+    # The model page's access requirements (none / agree button / form / manual approval) have
+    # changed over time, so check first and only then explain the possible cases.
+    step(3, "モデルの利用確認")
     if has_access():
-        say("  ✔ モデルを利用できます")
+        say("  ✔ モデルを利用できます（手続きは不要です）")
         return
-    say("  モデルを使うには、配布ページで利用条件への同意（申請）が必要です。")
-    say(f"  ブラウザで {REPO_URL} を開きます。")
-    say("  ページ上部のフォームに記入して送信してください（非商用ライセンス CC BY-NC 4.0 への同意です）。")
+    say("  このアカウントでは、まだモデルをダウンロードできません。")
+    say(f"  ブラウザでモデルのページ {REPO_URL} を開きます。")
+    say("  ページの表示に合わせて、次のどれかをしてください:")
+    say("   ・同意ボタンや申請フォームがある → 同意・送信する（非商用ライセンス CC BY-NC 4.0 です）")
+    say("   ・何も表示されない → そのまま Enter（ログインしたアカウントと同じか確認してください）")
+    say("   ・申請中（pending）と表示される → 承認を待ってから、もう一度 setup を実行")
     webbrowser.open(REPO_URL)
     while True:
-        pause("送信して、ページにファイル一覧が見えるようになったら Enter キーを押してください…")
+        pause("終わったら Enter キーを押してください…")
         if has_access():
             say("  ✔ モデルを利用できるようになりました")
             return
-        say("  まだ利用できないようです。承認まで少し時間がかかることがあります。")
+        say("  まだ利用できないようです。申請の承認に時間がかかることがあります。")
         if ask("  もう一度確認しますか？ [Y/n]: ", "y").lower().startswith("n"):
             say("  承認されたら、もう一度 setup を実行してください。")
             sys.exit(1)
