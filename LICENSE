@@ -1,32 +1,3 @@
-DeFormer Player
-Copyright (c) 2026 canid-56
-https://github.com/canid-56/deformer-player
-
-Licensed under the Creative Commons Attribution 4.0 International License
-(CC BY 4.0), except where noted below. The full license text follows.
-https://creativecommons.org/licenses/by/4.0/
-
-Attribution
------------
-When you share or adapt this work, credit it like this (any reasonable form that
-identifies the GitHub account and the repository is fine):
-
-    DeFormer Player by canid-56 (https://github.com/canid-56/deformer-player),
-    licensed under CC BY 4.0
-
-Files and components under other licenses
------------------------------------------
-- lowmem.py is adapted from DeFormer (Copyright (c) Meta Platforms, Inc. and
-  affiliates) and remains under CC BY-NC 4.0, the license of DeFormer:
-  https://creativecommons.org/licenses/by-nc/4.0/  (non-commercial use only)
-- frontend/src/stemIconData.ts contains icons from game-icons.net (CC BY 3.0)
-  and Material Design Icons (Apache License 2.0). See CREDITS.md.
-- DeFormer itself (installed as a dependency) and its model weights (downloaded
-  by the setup) are licensed under CC BY-NC 4.0 by Meta. Separating music with
-  this application therefore requires non-commercial use.
-
-=======================================================================
-
 Attribution 4.0 International
 
 =======================================================================

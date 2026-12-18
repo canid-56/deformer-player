@@ -238,7 +238,7 @@ NVIDIA のドライバーが古い可能性があります。<https://www.nvidia
 
 - **非商用利用のみ**: DeFormer 本体と AI モデルは Meta による **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)**（非営利）ライセンスです。このアプリで分離を行う場合も、**個人の練習・研究など非商用の目的に限って**使ってください
 - **音源の著作権**: 分離したパートは元の曲の一部です。市販の曲から作ったパートやカラオケ音源を公開・配布・販売することはできません（自分で練習するための利用にとどめてください）
-- **このリポジトリ**: **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**（[LICENSE](LICENSE)）。改変・再配布するときは、次のようにクレジットを表示してください
+- **このリポジトリ**: **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**（条文: [LICENSE](LICENSE)、クレジットの表記と例外: [NOTICE](NOTICE)）。改変・再配布するときは、次のようにクレジットを表示してください
   ```
   DeFormer Player by canid-56 (https://github.com/canid-56/deformer-player), licensed under CC BY 4.0
   ```
