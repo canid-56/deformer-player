@@ -1,0 +1,8 @@
+* text=auto
+# Windows launchers need CRLF; PowerShell scripts are UTF-8 with BOM (Windows PowerShell 5.1 reads Japanese text correctly).
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.sh  text eol=lf
+# Built frontend is committed so users do not need Node.js.
+frontend/dist/** -diff linguist-generated
+frontend/src/stemIconData.ts linguist-generated
