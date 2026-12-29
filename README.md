@@ -6,6 +6,12 @@ Meta FAIR が公開した音源分離 AI「[DeFormer](https://github.com/faceboo
 
 ![DeFormer Player の画面](docs/screenshot.jpg)
 
+🎬 デモ動画 / Demo: https://youtu.be/Z7vYhBx84_8
+
+> 🆕 **姉妹アプリ [Stem Fission Player](https://github.com/canid-56/stem-fission-player)**: ボーカル・ドラム・ベース・その他の4パートに分けるなら、こちらが手軽です。**exe をダブルクリックするだけ**で使えて（Python や Hugging Face の登録は不要）、モデルは MIT ライセンスです。日本語 / English 対応。
+>
+> Sister app: **[Stem Fission Player](https://github.com/canid-56/stem-fission-player)** — 4 parts (vocals / drums / bass / other), a one-click Windows exe, MIT-licensed model, English UI.
+
 > English: a local web UI for Meta FAIR's DeFormer (12-stem music source separation) with progressive playback, a stem mixer and cue markers for transcribing music by ear. Windows: double-click `setup.bat`, then `start.bat`. See [For developers](#開発者向け) below.
 > License: CC BY 4.0 — credit "DeFormer Player by canid-56 (https://github.com/canid-56/deformer-player)". DeFormer and its weights are CC BY-NC 4.0 (non-commercial).
 
